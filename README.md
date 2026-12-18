@@ -1,6 +1,6 @@
 # AFTERSHOCK – ما بعد الصدمة 💥🚀
 
-## 🎮 العب دلوقتي: <!-- PLAY_LINK: يتحط هنا لينك Vercel بعد النشر -->
+## 🎮 العب دلوقتي: https://aftershock-mocha.vercel.app
 
 لعبة تدمير مدينة من منظور الشخص الأول: شارع أمريكي فيه مباني طوب وإزاز بتتكسر حتت وتقع، عربيات وتاكسيات بتتقلب وتنفجر بسلسلة، قطر معلّق ماشي فوق الشارع، وعربية ذهبية متعلقة بونش… وانت معاك قاذف صواريخ.
 
@@ -24,7 +24,7 @@
 
 # AFTERSHOCK (English)
 
-## 🎮 Play now: <!-- PLAY_LINK: add the Vercel link here after publishing -->
+## 🎮 Play now: https://aftershock-mocha.vercel.app
 
 First-person urban destruction: an American street with breakable brick/glass buildings that collapse chunk by chunk, taxis and cars that flip and chain-explode, a moving elevated train, and a gold car hanging from a winch… and you have a rocket launcher.
 
